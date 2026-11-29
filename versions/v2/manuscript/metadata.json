@@ -1,0 +1,15 @@
+{
+  "id": "manna-mandal-tura-2026-cograph-distance-left-gap",
+  "revision": 2,
+  "problem_ids": ["manna-mandal-tura-2026-cograph-distance-left-gap", "manna-mandal-tura-2026-cograph-distance-multiplicity"],
+  "topic": "Open Problem 14.2(i) and the sharpness clause of 14.2(ii) of Manna, Mandal and Tura (arXiv:2611.06981v1)",
+  "title": "The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong’s answer",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We extend Dong’s negative answer (10 November 2026, Theorem 1) to Manna, Mandal and Tura’s cograph distance-gap question (arXiv:2611.06981v1, Open Problem 14.2(i), p. 22): in the joined matching with r edges, the spectrum of Lu, Huang and Huang yields a unique simple distance eigenvalue λ_r in (−3,−2) with r(−2−λ_r) → 1/2. For the sharpness clause of part (ii), we give an explicit infinite family of connected cographs at each Dilworth width k ≥ 2, with a nontrivial distance eigenvalue of multiplicity exactly k. Both results follow from cell-constant quotients and the spectra on their orthogonal complements.",
+  "summary": "The written proofs give the joined-matching simplicity, bound and limit, and the exact multiplicity at s−2 for a universal clique joined to isolates and a balanced complete multipartite graph. The linked Lean declarations rule out a uniform left gap, give a cotree criterion for multiplicity attainment, and establish a width-two attaining family.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/aacf9038af2da3b6de99b2b9291c52d0cf93a3bf/D5/S3/Combinatorics/SpectralGraph/MannaMandalTuraCographDistanceGapRefutation.lean"
+}

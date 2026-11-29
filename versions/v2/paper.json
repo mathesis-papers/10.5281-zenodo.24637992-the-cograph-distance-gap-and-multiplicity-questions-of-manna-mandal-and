@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 68895,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e400bb996c0920016a70737f254f34844acb961ee7a94ca04b85bbaf4c468114",
+      "sha256": "e400bb996c0920016a70737f254f34844acb961ee7a94ca04b85bbaf4c468114"
+    },
+    "source": {
+      "bytes": 9263,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "58dc4d9fd815d607e9cc112bd1be084e9b25dfe625dd31fe27761bef829d25e3",
+      "sha256": "58dc4d9fd815d607e9cc112bd1be084e9b25dfe625dd31fe27761bef829d25e3"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Dong’s negative answer (10 November 2026, Theorem 1) to Manna, Mandal and Tura’s cograph distance-gap question (arXiv:2611.06981v1, Open Problem 14.2(i), p. 22): in the joined matching with r edges, the spectrum of Lu, Huang and Huang yields a unique simple distance eigenvalue λ_r in (−3,−2) with r(−2−λ_r) → 1/2. For the sharpness clause of part (ii), we give an explicit infinite family of connected cographs at each Dilworth width k ≥ 2, with a nontrivial distance eigenvalue of multiplicity exactly k. Both results follow from cell-constant quotients and the spectra on their orthogonal complements.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "aacf9038af2da3b6de99b2b9291c52d0cf93a3bf",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/aacf9038af2da3b6de99b2b9291c52d0cf93a3bf/D5/S3/Combinatorics/SpectralGraph/MannaMandalTuraCographDistanceGapRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 68895,
+      "sha256": "e400bb996c0920016a70737f254f34844acb961ee7a94ca04b85bbaf4c468114",
+      "url": "/api/v1/collected-papers/manna-mandal-tura-2026-cograph-distance-left-gap/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-29T14:31:22.289432718Z",
+    "record": "manna-mandal-tura-2026-cograph-distance-left-gap",
+    "repository_name": "manna-mandal-tura-2026-cograph-distance-left-gap",
+    "source": {
+      "bytes": 9263,
+      "sha256": "58dc4d9fd815d607e9cc112bd1be084e9b25dfe625dd31fe27761bef829d25e3",
+      "url": "/api/v1/collected-papers/manna-mandal-tura-2026-cograph-distance-left-gap/files/source?version=2"
+    },
+    "title": "The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong’s answer",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-29T14:31:22.289432718Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "manna-mandal-tura-2026-cograph-distance-left-gap"
+  }
+}

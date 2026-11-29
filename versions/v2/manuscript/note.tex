@@ -1,0 +1,251 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong's answer},
+  pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Distance spectra of cographs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong's answer}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Dong's negative answer (10 November 2026, Theorem~1) to
+Manna, Mandal and Tura's cograph distance-gap question
+(arXiv:2611.06981v1, Open Problem~14.2(i), p.~22): in the joined matching
+with $r$ edges, the spectrum of Lu, Huang and Huang yields a unique simple
+distance eigenvalue $\lambda_r$ in $(-3,-2)$ with
+$r(-2-\lambda_r)\to\tfrac12$. For the sharpness
+clause of part~(ii), we give an explicit infinite family of connected
+cographs at each Dilworth width $k\ge2$, with a nontrivial distance
+eigenvalue of multiplicity exactly $k$. Both results follow from
+cell-constant quotients and the spectra on their orthogonal complements.
+\end{abstract}
+
+\section{Introduction}
+Manna, Mandal and Tura \cite[Open Problem~14.2(i), p.~22]{survey}
+ask whether some $\varepsilon>0$ makes $(-2-\varepsilon,-2)$ free of
+distance eigenvalues for \emph{all} connected cographs. A cograph is a
+finite simple graph with no induced four-vertex path. For a connected graph
+$G$, its distance matrix $D(G)$ has entry $d_G(u,v)$, the length of a
+shortest path from $u$ to $v$. The question concerns the left of $-2$,
+not the known eigenvalue-free interval $(-2,-1)$ \cite{loulin}.
+
+Dong \cite[Theorem~1 and \S2]{dong} answered the question negatively with
+$G_r=K_1\vee(K_1\sqcup rK_2)$ and obtained an eigenvalue in
+$(-2-1/(2r),-2)$. Here $\vee$ is the join (add all edges between the two
+graphs), $\sqcup$ is disjoint union, and $rK_2$ consists of $r$ disjoint
+edges. The posing survey gives $G_3$ as a numerical example
+\cite[\S6.1, p.~15]{survey}. Lu, Huang and Huang
+\cite[Lemma~3.16 and Appendix~A]{lu} give the full distance spectrum of
+$K_a\vee(mK_2\sqcup nK_1)$, which includes $G_r$ at $(a,m,n)=(1,r,1)$.
+Chen and Wang \cite[proof of Lemma~3]{chen} also give the distance quotient.
+We recall the calculation to extract the asymptotic and use the same
+decomposition to construct sharpness examples for part~(ii).
+
+There is also an adjacency route. For $r\ge3$, equation~(4) of
+Petrovi\'c, Radosavljevi\'c and Ra\v{s}ajski \cite{petrovic} specializes
+to an adjacency factor $x^3-x^2-(2r+1)x+1$ for $G_r$. Its signs at
+$0$ and $1/(2r+1)$ give a positive eigenvalue in between, as in
+Conde, Dratman and Grippo \cite[Lemma~6]{conde}. Dong
+\cite[Remark~1]{dong} transfers this to distance eigenvalues by taking two
+copies, joining them to a new vertex, and placing opposite eigenvectors
+on the two copies.
+
+\section{The eigenvalue below \texorpdfstring{$-2$}{-2}}
+
+\begin{theorem}\label{thm:main}
+For each integer $r\geq 1$, $G_r$ is a connected cograph and has exactly
+one distance eigenvalue $\lambda_r$ in $(-3,-2)$, counted with multiplicity.
+It satisfies
+\begin{equation}\label{eq:rate}
+  0<-2-\lambda_r<\frac{1}{2r},\qquad
+  \lim_{r\to\infty} r(-2-\lambda_r)=\frac12.
+\end{equation}
+In particular there is no uniform open distance-spectral gap to the left of
+$-2$ for connected cographs.
+\end{theorem}
+
+\begin{proof}
+We include the spectral decomposition of \cite[Lemma~3.16 and Appendix~A]{lu}
+in this case.
+Write $c$ for the universal vertex, $z$ for the other singleton, and
+$a_i,b_i$ for the ends of edge $i$. The graph is connected, and an induced
+four-vertex path cannot contain $c$ (which would have degree three in it)
+or lie in $G_r-c$ (whose components have at most two vertices). Distinct
+nonadjacent vertices are at distance two via $c$.
+
+Let $U$ be the three-dimensional space of vectors constant on each of the
+cells $\{c\}$, $\{z\}$ and $\{a_i,b_i:1\le i\le r\}$. The three rows of
+cell sums are, respectively, $(0,1,2r)$, $(1,0,4r)$ and $(1,2,4r-3)$,
+the last because each endpoint has one partner at distance one and $2r-2$
+other endpoints at distance two. Thus $D(G_r)$ preserves $U$ and acts on its
+three cell values by
+\[
+ Q_r=\begin{pmatrix}0&1&2r\\1&0&4r\\1&2&4r-3\end{pmatrix}.
+\]
+The vectors $e_{a_i}-e_{b_i}$, with $e_v$ the coordinate vector at $v$, are
+$(-1)$-eigenvectors: the two distance columns agree off the pair, and on the
+pair they give the negative of the difference vector. Vectors vanishing at
+$c,z$ and taking the common value $u_i$ on $a_i,b_i$ with $\sum_i u_i=0$
+are $(-3)$-eigenvectors. Indeed, their image is zero at $c,z$, and the
+value at either end of edge $i$ is $u_i+4\sum_{j\ne i}u_j=-3u_i$.
+These two mutually orthogonal spaces are orthogonal to $U$ and have
+dimensions $r$ and $r-1$, exhausting its orthogonal complement. Hence all
+eigenvalues in $(-3,-2)$ must come from $Q_r$.
+
+For $s=-2-\lambda$, expansion of the quotient determinant gives
+\begin{align*}
+ \det(\lambda I-Q_r)
+ &= (\lambda+3)(\lambda^2-1)-2r(\lambda+2)(2\lambda+1)\\
+ &=3-(6r-1)s-(4r+3)s^2-s^3=:F_r(s).
+\end{align*}
+On $s\geq 0$ the polynomial is strictly decreasing, with derivative strictly
+negative, since $6r-1>0$ and $4r+3>0$. At $s=0$ it equals $3$;
+at $s=1/(2r)$ it equals $-s(1+3s+s^2)<0$. It therefore has a unique,
+simple positive root $s_r$ and $0<s_r<1/(2r)$. So $\lambda_r=-2-s_r$
+lies in $(-3,-2)$ and is the only distance eigenvalue there. Rearranging
+$F_r(s_r)=0$ yields
+\[
+    r s_r=\frac{3+s_r-3s_r^2-s_r^3}{6+4s_r}.
+\]
+Since $s_r\to0$, this ratio tends to $1/2$. Finally, for any
+$\varepsilon>0$ take $r$ with $1/(2r)<\varepsilon$.
+\end{proof}
+
+\section{Attaining the multiplicity bound}
+
+Write $m_G(\lambda)$ for the multiplicity of a distance eigenvalue, extended
+by zero away from the spectrum. The Dilworth width $\nabla(G)$ is the maximum
+size of a set of pairwise incomparable vertices for the vicinal preorder
+$u\preceq v$ if $N(u)\subseteq N[v]$, where $N(u)$ and $N[v]$ are open
+and closed neighborhoods, respectively. Lou and Lin's bound is
+$m_G(\lambda)\le\nabla(G)$ for a connected cograph and $\lambda\ne-1,-2$
+\cite[Theorem~6.4 of the survey]{survey}. Open Problem~14.2(ii) asks for a
+characterization of equality and an explicit infinite attaining family.
+
+\begin{theorem}\label{thm:sharp}
+Let $k,s\ge2$ and $\ell,t\ge1$ be integers. Write $K_{s,\ldots,s}$ for
+the complete multipartite graph with $k$ parts of size $s$. The graph
+\[
+ H=K_\ell\vee(tK_1\sqcup K_{s,\ldots,s})
+\]
+is a connected cograph of width $k$. Its distance multiplicity at $s-2$ is
+$k$ if $\ell t=(s-1)(s+2t)$ and $k-1$ otherwise.
+\end{theorem}
+
+\begin{proof}
+Cliques, complete multipartite graphs and independent sets are cographs,
+and disjoint union and join preserve cographs: an induced four-vertex path
+is connected and its complement is connected. The universal clique ensures
+connectivity. Its vertices are comparable with every vertex, and each of the
+$t$ vertices isolated before the join has neighborhood contained in every
+closed neighborhood. Within any one multipartite part the vertices have
+the same open neighborhood. Between two parts the vertices are incomparable:
+each has a neighbor in the other's part not in the other's closed neighborhood,
+as $s\ge2$. Thus $\nabla(H)=k$.
+
+The cell-constant quotient on the universal clique, isolated block and
+multipartite block is
+\[
+ Q=\begin{pmatrix}
+ \ell-1&t&ks\\
+ \ell&2(t-1)&2ks\\
+ \ell&2t&(k+1)s-2
+ \end{pmatrix}.
+\]
+For the last diagonal entry, distances within a part sum to $2(s-1)$,
+and across the other parts to $(k-1)s$. Vectors of sum zero supported in
+the universal clique have eigenvalue $-1$; those supported in the isolated
+block or in an individual part have eigenvalue $-2$. Indeed, their
+distance columns agree outside the support block, and within it the
+off-diagonal entries are respectively $1$ or $2$. Vectors vanishing outside
+the multipartite block, with constant $u_j$ on part $j$ and $\sum_j u_j=0$,
+have eigenvalue $s-2$: their image on part $j$ is
+$2(s-1)u_j+s\sum_{i\ne j}u_i=(s-2)u_j$. These mutually orthogonal
+subspaces have total dimension $(\ell-1)+(t-1)+k(s-1)+(k-1)=|V(H)|-3$,
+so the multiplicity at $s-2$ is $k-1$ plus the nullity of $(s-2)I-Q$.
+
+Subtracting row~1 from row~3 and twice the original row~3 from row~2
+of this shifted matrix gives rows $(-(s-1),-t,0)$ and $(\ell,s+2t,0)$.
+Since the unchanged row~1 has third entry $-ks\ne0$, the nullity
+is one exactly when those two rows are dependent, and zero otherwise.
+Their dependence is equivalent to $\ell t=(s-1)(s+2t)$.
+\end{proof}
+
+\begin{corollary}\label{cor:sharp}
+For every fixed $k\ge2$, taking $t=s(s-1)$ and $\ell=2s-1$ gives
+infinitely many attaining cographs, as $s=2,3,\ldots$ yields strictly
+increasing orders. Taking instead $\ell=1$ with the same $t$ gives
+$m_H(s-2)=k-1$, as in the three computations in \S6.1 of the survey.
+\end{corollary}
+
+For $t=s(s-1)$, the criterion reduces to $\ell=2s-1$. The case $k=s=2$
+then has nine vertices and multiplicity two at zero. The criterion concerns
+only this construction. At width one, stars attain equality: all vertices
+are comparable and the positive largest distance eigenvalue is simple by
+Perron--Frobenius.
+
+\paragraph{Verification.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/aacf9038af2da3b6de99b2b9291c52d0cf93a3bf/D5/S3/Combinatorics/SpectralGraph/MannaMandalTuraCographDistanceGapRefutation.lean}{Lean source},
+\texttt{registered\_family\_counters\_gap} gives a distance eigenvalue of
+a connected family member in every $(-2-\varepsilon,-2)$ for $\varepsilon>0$;
+\texttt{result} rules out the uniform gap. The
+\href{https://github.com/the-omega-institute/trureturing/blob/371261d3e5021c3ee74edbe579a6eaf394a92653/D5/S3/Combinatorics/SpectralGraph/Cographs/CographDistanceMultiplicity.lean}{multiplicity Lean source}
+gives, in \texttt{result}, a finite cotree criterion for attainment and an
+infinite attaining family at width two. The simplicity, bound and limit in
+Theorem~\ref{thm:main} and the formula in Theorem~\ref{thm:sharp} have
+written proofs. Exact finite checks cover $1\le r\le8$ and twenty
+multipartite examples, including both cases of the formula.
+
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\setlength{\parsep}{0pt}
+\bibitem{chen} H.~Chen and G.~Wang,
+\emph{The lower bound of sum of two largest eigenvalues of the distance matrix of firefly graph},
+J. Henan Normal Univ. (Nat. Sci. Ed.) \textbf{46}(1) (2018), 37--44.
+\href{https://doi.org/10.16366/j.cnki.1000-2367.2018.01.006}{doi:10.16366/j.cnki.1000-2367.2018.01.006}.
+\bibitem{conde} C.~M. Conde, E.~Dratman and L.~N. Grippo,
+\emph{A sharp forbidden interval for the nontrivial adjacency eigenvalues
+of trivially perfect graphs}, \href{https://arxiv.org/abs/2606.06052v1}{arXiv:2606.06052v1} (2026).
+\bibitem{dong} H.~Dong, \emph{Connected cographs with distance eigenvalues
+just below $-2$},
+\href{https://github.com/Horace-Maxwell/ai4math-results/blob/a104be9c0d4aaeeea65f6f62fed064525180a939/papers/cograph-distance/note.pdf}{10 November 2026}.
+\bibitem{loulin} Z.~Lou and H.~Lin,
+\emph{Distance eigenvalues of a cograph and their multiplicities},
+Linear Algebra Appl.\ \textbf{608} (2021), 1--12.
+\href{https://doi.org/10.1016/j.laa.2020.08.016}{doi:10.1016/j.laa.2020.08.016}.
+\bibitem{lu} L.~Lu, Q.~Huang and X.~Huang,
+\emph{The graphs with exactly two distance eigenvalues different from $-1$ and $-3$},
+J. Algebr. Comb. \textbf{45} (2017), 629--647.
+\href{https://arxiv.org/abs/1606.07551v1}{arXiv:1606.07551v1}.
+\bibitem{survey} P.~Manna, S.~Mandal and F.~C. Tura,
+\emph{The spectral theory of cographs: A survey, organized by graph matrix},
+\href{https://arxiv.org/abs/2611.06981v1}{arXiv:2611.06981v1} (2026).
+\bibitem{petrovic} M.~Petrovi\'c, Z.~Radosavljevi\'c and M.~Ra\v{s}ajski,
+\emph{Cacti with a Given Spectral Property}, Sci. Publ. State Univ.
+Novi Pazar Ser.~A \textbf{3}(2) (2011), 101--115.
+\href{https://scipub-a.np.ac.rs/archive/2011/vol-3-no-2-2011/cacti-with-a-given-spectral-property.html}{Publisher copy}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}
