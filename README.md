@@ -5,13 +5,15 @@
 We extend Dong’s negative answer (10 November 2026, Theorem 1) to Manna, Mandal and Tura’s cograph distance-gap question (arXiv:2611.06981v1, Open Problem 14.2(i), p. 22): in the joined matching with r edges, the spectrum of Lu, Huang and Huang yields a unique simple distance eigenvalue λ_r in (−3,−2) with r(−2−λ_r) → 1/2. For the sharpness clause of part (ii), we give an explicit infinite family of connected cographs at each Dilworth width k ≥ 2, with a nontrivial distance eigenvalue of multiplicity exactly k. Both results follow from cell-constant quotients and the spectra on their orthogonal complements.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24637993](https://doi.org/10.5281/zenodo.24637993)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24637992](https://doi.org/10.5281/zenodo.24637992)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [manna-mandal-tura-2026-cograph-distance-left-gap](https://mathesis-omega-research.apps.chrono-ai.fun/papers/manna-mandal-tura-2026-cograph-distance-left-gap?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong’s answer. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/manna-mandal-tura-2026-cograph-distance-left-gap?version=2
+Haobo Ma, Wenlin Zhang (2026). The cograph distance gap and multiplicity questions of Manna, Mandal and Tura: an extension of Dong’s answer. Mathesis, version 2. https://doi.org/10.5281/zenodo.24637993
 
 ## Statement progress
 

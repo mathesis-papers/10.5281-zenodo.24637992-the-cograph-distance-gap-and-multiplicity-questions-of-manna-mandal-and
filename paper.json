@@ -28,9 +28,9 @@
         "name": "Wenlin Zhang"
       }
     ],
-    "concept_doi": null,
+    "concept_doi": "10.5281/zenodo.24637992",
     "current_version": 2,
-    "doi": null,
+    "doi": "10.5281/zenodo.24637993",
     "kind": "note",
     "lean_source": {
       "revision": "aacf9038af2da3b6de99b2b9291c52d0cf93a3bf",
@@ -47,7 +47,7 @@
     "publication": "public",
     "published_on": "2026-11-29T14:31:22.289432718Z",
     "record": "manna-mandal-tura-2026-cograph-distance-left-gap",
-    "repository_name": "manna-mandal-tura-2026-cograph-distance-left-gap",
+    "repository_name": "10.5281-zenodo.24637992-the-cograph-distance-gap-and-multiplicity-questions-of-manna-mandal-and",
     "source": {
       "bytes": 9263,
       "sha256": "58dc4d9fd815d607e9cc112bd1be084e9b25dfe625dd31fe27761bef829d25e3",
