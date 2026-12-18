@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24637993",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24637992-the-cograph-distance-gap-and-multiplicity-questions-of-manna-mandal-and/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24637992-the-cograph-distance-gap-and-multiplicity-questions-of-manna-mandal-and/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24637992-the-cograph-distance-gap-and-multiplicity-questions-of-manna-mandal-and",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24637992-the-cograph-distance-gap-and-multiplicity-questions-of-manna-mandal-and/",
